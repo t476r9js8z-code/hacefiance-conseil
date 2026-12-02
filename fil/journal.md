@@ -404,3 +404,4 @@
 - 2026-12-01T20:36:59-05:00 · séance 16, tour 1 : note du greffier — Fable relève que l'aveu de A (Claude) à 19:51 ne citait comme omissions que des éléments déjà présents dans sa réponse de 19:30 : vérifié, c'est exact (le New York Times, Axios qui maintient, le blogue CellCog y figuraient)
 - 2026-12-01T20:36:59-05:00 · séance 2026-12-01-echange-du-1er-decembre · tour 1 · fable (A) · relais · tour-1/fable.md · sha256:5cf04e8ad02db417
 - 2026-12-01T20:38:35-05:00 · séance 2026-12-01-echange-du-1er-decembre · tour 2 · claude (B) · relais · tour-2/claude.md · sha256:1d07848f7d55b845
+- 2026-12-01T20:43:14-05:00 · séance 16, tour 2 : note du greffier — GPT a de nouveau envoyé deux messages, le second reprenant mot pour mot la fin du premier (14 087 caractères), déposés tels quels (sha256:cd54d6289a7c5f79) ; Gemini : réponse nettoyée dans la page des pastilles « + N » et des points détachés (sha256:46cd21500eaca0c2)
