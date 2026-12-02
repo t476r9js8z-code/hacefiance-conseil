@@ -388,3 +388,4 @@
 - 2026-12-01T19:21:04-05:00 · paroles de Fabien, 1er décembre 19:20 (hétéronomie comme somme des autonomies ; sortie du capital) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:57ba74ea96ed3ea0
 - 2026-12-01T19:30:24-05:00 · paroles de Fabien, 1er décembre 19:30 (harmonie et résonance, phénomènes à toutes les échelles) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:bc5ecc14306bce20
 - 2026-12-01T19:38:59-05:00 · paroles de Fabien, 1er décembre 19:38 (hors séance : interviews de Dario Amodei) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:3a70036a67f6cc31
+- 2026-12-01T19:43:12-05:00 · paroles de Fabien, 1er décembre 19:42 (hors séance : référence Futurism) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:dad75f2dde9d7639
