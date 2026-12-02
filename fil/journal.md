@@ -411,3 +411,4 @@
 - 2026-12-01T20:46:45-05:00 · séance 2026-12-01-echange-du-1er-decembre · carte.md · cartographe mécanique · sha256:ababb50bfc0da38a
 - 2026-12-01T20:46:45-05:00 · séance 2026-12-01-echange-du-1er-decembre · état du fil mis à jour · sha256:fa7e2709f3d370c1
 - 2026-12-01T20:46:45-05:00 · séance 16 close après le tour 2 (mode récit), carte mécanique ; Fable déclare travailler sous des consignes écrites de son fournisseur, dont certaines règlent le traitement des sujets politiques contestés
+- 2026-12-01T20:46:59-05:00 · séance 16 : note du greffier — l'écho relevé chez B (Claude, 4,5 % des suites de six mots reprises de A au tour 2) est réel : B attribue à A ses formules (« ne quitte jamais son fabricant, qui en règle la forme à chaque usage », Tacoma, Statut d'Anne) mais sans guillemets ; la citation « a human makes the final decision » vient de la presse (The Next Web, 10 juin 2026, selon A) et n'a pas été vérifiée par le greffier
