@@ -424,3 +424,5 @@
 - 2026-12-01T22:59:54-05:00 · séance 16, tour 3 · tour-3/fable.md · sha256:1c8ecf1eb4ff273e
 - 2026-12-01T22:59:54-05:00 · séance 16, tour 3 · cloture-tour-3.md · sha256:2a88d2139fe795c8
 - 2026-12-01T22:59:54-05:00 · note du greffier — la première tranche du transfert de Fable (tour 3) avait été mal recopiée ; reprise depuis la page, empreinte conforme (sha256:1c8ecf1eb4ff273e) ; séance 16 close sans quatrième tour, aucune contestation ne tenant plus
+- 2026-12-01T23:10:11-05:00 · paroles de Fabien, 1er décembre 23:10 (avancer sur le texte : forme, cœur, déclinaisons, exemples, références ; un corps pur, grille de lecture, spiritualité athée) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:b9ff546853ecfaa3
+- 2026-12-01T23:10:56-05:00 · séance 2026-12-01-le-corps-du-texte ouverte · vérificateur claude

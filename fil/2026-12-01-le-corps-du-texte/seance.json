@@ -1,0 +1,20 @@
+{
+  "numero": 17,
+  "creee": "2026-12-01T23:10:56-05:00",
+  "graine": 809747209,
+  "participants": [
+    "claude",
+    "gpt",
+    "gemini",
+    "fable"
+  ],
+  "lettres": {
+    "claude": "C",
+    "gpt": "A",
+    "gemini": "D",
+    "fable": "B"
+  },
+  "verificateur": "claude",
+  "journalise": [],
+  "mode": "recit"
+}
