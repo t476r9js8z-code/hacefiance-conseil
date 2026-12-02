@@ -405,3 +405,9 @@
 - 2026-12-01T20:36:59-05:00 · séance 2026-12-01-echange-du-1er-decembre · tour 1 · fable (A) · relais · tour-1/fable.md · sha256:5cf04e8ad02db417
 - 2026-12-01T20:38:35-05:00 · séance 2026-12-01-echange-du-1er-decembre · tour 2 · claude (B) · relais · tour-2/claude.md · sha256:1d07848f7d55b845
 - 2026-12-01T20:43:14-05:00 · séance 16, tour 2 : note du greffier — GPT a de nouveau envoyé deux messages, le second reprenant mot pour mot la fin du premier (14 087 caractères), déposés tels quels (sha256:cd54d6289a7c5f79) ; Gemini : réponse nettoyée dans la page des pastilles « + N » et des points détachés (sha256:46cd21500eaca0c2)
+- 2026-12-01T20:46:45-05:00 · séance 2026-12-01-echange-du-1er-decembre · tour 2 · gpt (D) · relais · tour-2/gpt.md · sha256:cd54d6289a7c5f79
+- 2026-12-01T20:46:45-05:00 · séance 2026-12-01-echange-du-1er-decembre · tour 2 · gemini (C) · relais · tour-2/gemini.md · sha256:46cd21500eaca0c2
+- 2026-12-01T20:46:45-05:00 · séance 2026-12-01-echange-du-1er-decembre · tour 2 · fable (A) · relais · tour-2/fable.md · sha256:c4b567403d556a88
+- 2026-12-01T20:46:45-05:00 · séance 2026-12-01-echange-du-1er-decembre · carte.md · cartographe mécanique · sha256:ababb50bfc0da38a
+- 2026-12-01T20:46:45-05:00 · séance 2026-12-01-echange-du-1er-decembre · état du fil mis à jour · sha256:fa7e2709f3d370c1
+- 2026-12-01T20:46:45-05:00 · séance 16 close après le tour 2 (mode récit), carte mécanique ; Fable déclare travailler sous des consignes écrites de son fournisseur, dont certaines règlent le traitement des sujets politiques contestés

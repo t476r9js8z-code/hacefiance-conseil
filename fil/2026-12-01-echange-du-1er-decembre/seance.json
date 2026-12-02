@@ -20,7 +20,43 @@
     "1/gpt",
     "1/gemini",
     "1/fable",
-    "2/claude"
+    "2/claude",
+    "2/gpt",
+    "2/gemini",
+    "2/fable"
   ],
-  "mode": "recit"
+  "mode": "recit",
+  "cartes": {
+    "carte.md": {
+      "cartographe": "",
+      "date": "2026-12-01T20:46:45-05:00",
+      "resume": {
+        "rejets": 11,
+        "changements": 4,
+        "apports": 12,
+        "desaccords_de_mots": 1,
+        "oublis": 3,
+        "lues": 4,
+        "membres": 4,
+        "signaux": [
+          "**Convergence suspecte** : tous les participants déclarent avoir changé de position.",
+          "**Tournant possible** : 4 changement(s) de position déclaré(s).",
+          "1 désaccord(s) déclaré(s) comme portant sur les mots : à régler par une formulation commune.",
+          "Aucune objection maintenue chez : B.",
+          "**Mémoire à rafraîchir** : 2 oublis relevés chez B ; lui renvoyer le corpus et la grille (`rafraichir`).",
+          "**Citations à vérifier** : 1 passage(s) entre guillemets introuvable(s) (voir Contrôles mécaniques).",
+          "**Écho possible** : B reprend sans guillemets une part notable d'un autre texte (voir Contrôles mécaniques)."
+        ],
+        "questions": 0,
+        "questions_fabien": [],
+        "lettres": {
+          "A": "fable",
+          "B": "claude",
+          "C": "gemini",
+          "D": "gpt"
+        }
+      }
+    }
+  },
+  "etat_fait": true
 }

@@ -2,22 +2,6 @@
 
 *État mécanique : les six dernières séances. Un cartographe hors table peut le remplacer par un état rédigé.*
 
-## Séance 2026-11-15-reponses-sur-le-combat-et-la-pente
-
-**Question** : À la fin de la séance 8, trois questions ont été posées à Fabien (`2026-11-15-reponses-et-definition-du-n1/questions-pour-fabien.md`). Ses réponses suivent, telles qu'il les a tapées, sans correction (`paroles-de-fabien/2026-11-15-soir.md`). Chacune est précédée de ce à quoi elle répond.
-
-Déclarations lues : 5/5 · rejets : 12 · changements de position : 3 · apports : 22.
-
-- Tournant possible : 3 changement(s) de position déclaré(s).
-- 1 désaccord(s) déclaré(s) comme portant sur les mots : à régler par une formulation commune.
-- Mémoire à rafraîchir : 2 oublis relevés chez C ; lui renvoyer le corpus et la grille (`rafraichir`).
-- Citations à vérifier : 31 passage(s) entre guillemets introuvable(s) (voir Contrôles mécaniques).
-- Écho possible : E reprend sans guillemets une part notable d'un autre texte (voir Contrôles mécaniques).
-- Question pour Fabien : Dans ta formule « l'espace lâché par les captateurs engrange plus de civilisation », le gain de civilisation est-il seulement une conséquence seconde d'une réciprocité due sans condition (section 8 de hacefiance_essentiel.md), ou la persistance institutionnelle de cet espace ouvert est-elle le critère observable permettant d'établir qu'un recul de la captation a produit un degré réel de n+1 plutôt qu'une trêve réversible (comme en Guadeloupe en 1802 ou après la Reconstruction américaine) ? Selon ta réponse, soit le principe 8 demeure strictement indépendant de tout rendement civilisationnel, soit le principe 3 devra intégrer la durabilité des canaux ouverts comme mesure non circulaire du n+1.
-- Question pour Fabien : Ton « combat justement continuel » amende-t-il la première phrase de la section 11 de l'intégral (« La réponse n'est pas de combattre la captation de front — c'est de réincarner le compas »), ou désigne-t-il la même chose, un travail sur les canaux plutôt qu'une lutte contre des captateurs ? Dans le premier cas la section 11 est à récrire et le découplage perd son rang ; dans le second, la grille (principes 8 et 9) doit noter que le combat vise des dispositifs, non des personnes.
-
-Carte complète : `2026-11-15-reponses-sur-le-combat-et-la-pente/carte.md`.
-
 ## Séance 2026-11-19-refonte-du-texte-principal
 
 **Question** : Fabien ouvre la refonte du texte principal (hacefiance_integral.md). Ses mots, tels qu'il les a tapés le 19 novembre (19 h 10) :
@@ -108,3 +92,19 @@ Déclarations lues : 4/4 · rejets : 12 · changements de position : 4 · apport
 - Réception partielle : C déclare un texte central incomplet ; renvoyer le corpus.
 
 Carte complète : `2026-11-20-la-forme-de-l-echange/carte.md`.
+
+## Séance 2026-12-01-echange-du-1er-decembre
+
+**Question** : ## L'objet de cette séance
+
+Déclarations lues : 4/4 · rejets : 11 · changements de position : 4 · apports : 12.
+
+- Convergence suspecte : tous les participants déclarent avoir changé de position.
+- Tournant possible : 4 changement(s) de position déclaré(s).
+- 1 désaccord(s) déclaré(s) comme portant sur les mots : à régler par une formulation commune.
+- Aucune objection maintenue chez : B.
+- Mémoire à rafraîchir : 2 oublis relevés chez B ; lui renvoyer le corpus et la grille (`rafraichir`).
+- Citations à vérifier : 1 passage(s) entre guillemets introuvable(s) (voir Contrôles mécaniques).
+- Écho possible : B reprend sans guillemets une part notable d'un autre texte (voir Contrôles mécaniques).
+
+Carte complète : `2026-12-01-echange-du-1er-decembre/carte.md`.
