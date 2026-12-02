@@ -387,3 +387,4 @@
 - 2026-11-21T00:12:29-05:00 · séance 15 close après le tour 2 (mode récit), carte mécanique seulement ; la proposition qui converge sera soumise à Fabien, le greffier ne la tient pas pour adoptée puisqu'il y a siégé
 - 2026-12-01T19:21:04-05:00 · paroles de Fabien, 1er décembre 19:20 (hétéronomie comme somme des autonomies ; sortie du capital) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:57ba74ea96ed3ea0
 - 2026-12-01T19:30:24-05:00 · paroles de Fabien, 1er décembre 19:30 (harmonie et résonance, phénomènes à toutes les échelles) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:bc5ecc14306bce20
+- 2026-12-01T19:38:59-05:00 · paroles de Fabien, 1er décembre 19:38 (hors séance : interviews de Dario Amodei) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:3a70036a67f6cc31
