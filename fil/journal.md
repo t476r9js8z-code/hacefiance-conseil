@@ -418,3 +418,4 @@
 - 2026-12-01T22:48:32-05:00 · paroles de Fabien, 1er décembre 22:48 (fuite des cerveaux, acquis non reconnus, aspiration vers l'IA et la finance) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:ff261959febd04f7
 - 2026-12-01T22:50:38-05:00 · paroles de Fabien, 1er décembre 22:50 (accord pour un troisième tour de la séance 16) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:1608d0f44c81ca0f
 - 2026-12-01T22:51:06-05:00 · séance 16, tour 3 (restreint, consigne écrite à la main hors de conseil.py, prose sans bloc JSON) : fil/2026-12-01-echange-du-1er-decembre/relais/tour-3.consigne.md · sha256:a721e12b096e7d38 ; relayée aux trois sièges dans leurs discussions
+- 2026-12-01T22:52:20-05:00 · séance 16, tour 3 · claude (B) · tour-3/claude.md · sha256:ae14516abf161a0a
