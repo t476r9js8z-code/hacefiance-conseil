@@ -432,3 +432,13 @@
 - 2026-12-01T23:21:17-05:00 · séance 2026-12-01-le-corps-du-texte · tour 1 · gpt (A) · relais · tour-1/gpt.md · sha256:002e35088dad1fe9
 - 2026-12-01T23:21:17-05:00 · séance 2026-12-01-le-corps-du-texte · tour 1 · gemini (D) · relais · tour-1/gemini.md · sha256:827037616c64e4e3
 - 2026-12-01T23:21:17-05:00 · séance 2026-12-01-le-corps-du-texte · tour 1 · fable (B) · relais · tour-1/fable.md · sha256:d5ec8a2eb2d00da8
+- 2026-12-01T23:29:29-05:00 · séance 2026-12-01-le-corps-du-texte · tour 2 · claude (C) · relais · tour-2/claude.md · sha256:ada5c811507565bc
+- 2026-12-01T23:29:29-05:00 · séance 2026-12-01-le-corps-du-texte · tour 2 · gpt (A) · relais · tour-2/gpt.md · sha256:47e8539cbcd8bef3
+- 2026-12-01T23:29:29-05:00 · séance 2026-12-01-le-corps-du-texte · tour 2 · gemini (D) · relais · tour-2/gemini.md · sha256:b7de133c8b29823c
+- 2026-12-01T23:29:29-05:00 · séance 2026-12-01-le-corps-du-texte · tour 2 · fable (B) · relais · tour-2/fable.md · sha256:7fe67db45455212d
+- 2026-12-01T23:29:29-05:00 · séance 2026-12-01-le-corps-du-texte · carte.md · cartographe mécanique · sha256:5533d1a1dbec5f99
+- 2026-12-01T23:29:29-05:00 · séance 2026-12-01-le-corps-du-texte · état du fil mis à jour · sha256:269cb280fbe29a33
+- 2026-12-01T23:29:41-05:00 · séance 17, tour 2 : consignes relayées à GPT, Gemini et Fable (consignes jointes, message de relais identique, Fable prié de répondre sans créer de fichier)
+- 2026-12-01T23:29:41-05:00 · séance 17, tour 2 : note du greffier — GPT a envoyé trois messages : un préambule (366 car.), une note de lecture (485 car.), puis la réponse (18 413 car.) ; seule la réponse est déposée (sha256:47e8539cbcd8bef3)
+- 2026-12-01T23:29:41-05:00 · séance 17, tour 2 : note du greffier — réponse de Gemini nettoyée des artefacts d'interface (un « : » et un « ; » détachés sur leur propre ligne, recollés) ; texte extrait avant ce recollage sha256:a74be01c84834ca5
+- 2026-12-01T23:29:41-05:00 · séance 17, tour 2 : note du greffier — l'écho relevé par la carte chez C (3 % des suites de six mots, reprises de B) vient du passage révisé, qui reprend sans guillemets les gestes proposés par B (« chercher qui nos actes atteignent… transmettre ») et sa formule « ne se mérite ni ne se retire » ; l'emprunt est déclaré dans le bloc « accepte », non dans le texte
