@@ -421,3 +421,6 @@
 - 2026-12-01T22:52:20-05:00 · séance 16, tour 3 · claude (B) · tour-3/claude.md · sha256:ae14516abf161a0a
 - 2026-12-01T22:55:45-05:00 · séance 16, tour 3 · gpt · tour-3/gpt.md · sha256:d557ff114ea122bb
 - 2026-12-01T22:55:45-05:00 · séance 16, tour 3 · gemini · tour-3/gemini.md · sha256:69c809e311f0cf2a
+- 2026-12-01T22:59:54-05:00 · séance 16, tour 3 · tour-3/fable.md · sha256:1c8ecf1eb4ff273e
+- 2026-12-01T22:59:54-05:00 · séance 16, tour 3 · cloture-tour-3.md · sha256:2a88d2139fe795c8
+- 2026-12-01T22:59:54-05:00 · note du greffier — la première tranche du transfert de Fable (tour 3) avait été mal recopiée ; reprise depuis la page, empreinte conforme (sha256:1c8ecf1eb4ff273e) ; séance 16 close sans quatrième tour, aucune contestation ne tenant plus
