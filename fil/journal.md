@@ -428,3 +428,4 @@
 - 2026-12-01T23:10:56-05:00 · séance 2026-12-01-le-corps-du-texte ouverte · vérificateur claude
 - 2026-12-01T23:12:00-05:00 · séance 17, tour 1 : consignes relayées à GPT (discussion 6af14c47…), Gemini (même discussion, avec le texte central intégral) et Fable (discussion neuve 3820e11f-e61e-4344-b26c-29ba5f6dde28, avec son dossier)
 - 2026-12-01T23:12:24-05:00 · séance 2026-12-01-le-corps-du-texte · tour 1 · claude (C) · relais · tour-1/claude.md · sha256:4b713127fce29622
+- 2026-12-01T23:16:57-05:00 · séance 17, tour 1 : note du greffier — GPT a de nouveau envoyé deux messages, le second (10 299 car.) contenu mot pour mot dans le premier (vérifié dans la page) ; seul le premier est déposé (sha256:002e35088dad1fe9)
