@@ -16,7 +16,9 @@
   },
   "verificateur": "gpt",
   "journalise": [
-    "1/claude"
+    "1/claude",
+    "1/gpt",
+    "1/gemini"
   ],
   "mode": "recit"
 }

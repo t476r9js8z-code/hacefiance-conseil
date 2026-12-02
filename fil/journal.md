@@ -398,3 +398,6 @@
 - 2026-12-01T20:15:07-05:00 · séance 2026-12-01-echange-du-1er-decembre ouverte · vérificateur gpt
 - 2026-12-01T20:26:13-05:00 · séance 16, tour 1 : consignes relayées à GPT (discussion 6af14c47…), Gemini (même discussion, avec le texte central intégral) et Fable (discussion neuve 85c3f1d6-4bf7-4766-a727-d5acf3a32b4b, avec son dossier)
 - 2026-12-01T20:26:46-05:00 · séance 2026-12-01-echange-du-1er-decembre · tour 1 · claude (B) · relais · tour-1/claude.md · sha256:e8493f32b3ac04b4
+- 2026-12-01T20:31:38-05:00 · séance 16, tour 1 : note du greffier — GPT : réponse brute sha256:d0d9b792a1cf0b7e, déposée telle quelle (balises <Entity …/> et <Cite …/> de son outil conservées) ; Gemini : réponse brute sha256:240345bc1d6ae116, déposée sans les pastilles de sources « + N » et avec les 27 points détachés par l'interface recollés à leur phrase
+- 2026-12-01T20:31:38-05:00 · séance 2026-12-01-echange-du-1er-decembre · tour 1 · gpt (D) · relais · tour-1/gpt.md · sha256:d0d9b792a1cf0b7e
+- 2026-12-01T20:31:38-05:00 · séance 2026-12-01-echange-du-1er-decembre · tour 1 · gemini (C) · relais · tour-1/gemini.md · sha256:9b3a0622fedecee8
