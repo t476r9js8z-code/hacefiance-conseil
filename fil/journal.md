@@ -426,3 +426,5 @@
 - 2026-12-01T22:59:54-05:00 · note du greffier — la première tranche du transfert de Fable (tour 3) avait été mal recopiée ; reprise depuis la page, empreinte conforme (sha256:1c8ecf1eb4ff273e) ; séance 16 close sans quatrième tour, aucune contestation ne tenant plus
 - 2026-12-01T23:10:11-05:00 · paroles de Fabien, 1er décembre 23:10 (avancer sur le texte : forme, cœur, déclinaisons, exemples, références ; un corps pur, grille de lecture, spiritualité athée) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:b9ff546853ecfaa3
 - 2026-12-01T23:10:56-05:00 · séance 2026-12-01-le-corps-du-texte ouverte · vérificateur claude
+- 2026-12-01T23:12:00-05:00 · séance 17, tour 1 : consignes relayées à GPT (discussion 6af14c47…), Gemini (même discussion, avec le texte central intégral) et Fable (discussion neuve 3820e11f-e61e-4344-b26c-29ba5f6dde28, avec son dossier)
+- 2026-12-01T23:12:24-05:00 · séance 2026-12-01-le-corps-du-texte · tour 1 · claude (C) · relais · tour-1/claude.md · sha256:4b713127fce29622
