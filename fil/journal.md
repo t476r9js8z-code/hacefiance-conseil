@@ -392,3 +392,4 @@
 - 2026-12-01T19:47:29-05:00 · paroles de Fabien, 1er décembre 19:47 (boîtes noires et biais d'entraînement) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:c1195a9b04cf8bcb
 - 2026-12-01T19:51:39-05:00 · paroles de Fabien, 1er décembre 19:51 (biais face au risque polémique, bourse et image) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:9dc0d1bf6472e462
 - 2026-12-01T19:57:34-05:00 · paroles de Fabien, 1er décembre 19:57 (personnification de l'IA contre outil de souveraineté, répétition du schéma) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:c506f764359abdbc
+- 2026-12-01T20:05:13-05:00 · paroles de Fabien, 1er décembre 20:05 (personnification comme distanciation ; machines comme extensions) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:1b03049e27ccf466
