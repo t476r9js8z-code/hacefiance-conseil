@@ -415,3 +415,4 @@
 - 2026-12-01T20:55:35-05:00 · paroles de Fabien, 1er décembre 20:55 (sur le nombre de tours de la séance 16) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:2bc87a6f8199b59d
 - 2026-12-01T22:31:26-05:00 · paroles de Fabien, 1er décembre 22:31 (nombre de tours ; le marteau ; la sortie du capital) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:88be124c8401bdf7
 - 2026-12-01T22:40:16-05:00 · paroles de Fabien, 1er décembre 22:40 (formes de migration ; capital extractif, paradis fiscaux et anonymat) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:259d3d1c2ba030b1
+- 2026-12-01T22:48:32-05:00 · paroles de Fabien, 1er décembre 22:48 (fuite des cerveaux, acquis non reconnus, aspiration vers l'IA et la finance) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:ff261959febd04f7
