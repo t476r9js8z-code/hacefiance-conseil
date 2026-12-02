@@ -401,3 +401,5 @@
 - 2026-12-01T20:31:38-05:00 · séance 16, tour 1 : note du greffier — GPT : réponse brute sha256:d0d9b792a1cf0b7e, déposée telle quelle (balises <Entity …/> et <Cite …/> de son outil conservées) ; Gemini : réponse brute sha256:240345bc1d6ae116, déposée sans les pastilles de sources « + N » et avec les 27 points détachés par l'interface recollés à leur phrase
 - 2026-12-01T20:31:38-05:00 · séance 2026-12-01-echange-du-1er-decembre · tour 1 · gpt (D) · relais · tour-1/gpt.md · sha256:d0d9b792a1cf0b7e
 - 2026-12-01T20:31:38-05:00 · séance 2026-12-01-echange-du-1er-decembre · tour 1 · gemini (C) · relais · tour-1/gemini.md · sha256:9b3a0622fedecee8
+- 2026-12-01T20:36:59-05:00 · séance 16, tour 1 : note du greffier — Fable relève que l'aveu de A (Claude) à 19:51 ne citait comme omissions que des éléments déjà présents dans sa réponse de 19:30 : vérifié, c'est exact (le New York Times, Axios qui maintient, le blogue CellCog y figuraient)
+- 2026-12-01T20:36:59-05:00 · séance 2026-12-01-echange-du-1er-decembre · tour 1 · fable (A) · relais · tour-1/fable.md · sha256:5cf04e8ad02db417
