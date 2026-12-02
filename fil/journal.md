@@ -389,3 +389,4 @@
 - 2026-12-01T19:30:24-05:00 · paroles de Fabien, 1er décembre 19:30 (harmonie et résonance, phénomènes à toutes les échelles) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:bc5ecc14306bce20
 - 2026-12-01T19:38:59-05:00 · paroles de Fabien, 1er décembre 19:38 (hors séance : interviews de Dario Amodei) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:3a70036a67f6cc31
 - 2026-12-01T19:43:12-05:00 · paroles de Fabien, 1er décembre 19:42 (hors séance : référence Futurism) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:dad75f2dde9d7639
+- 2026-12-01T19:47:29-05:00 · paroles de Fabien, 1er décembre 19:47 (boîtes noires et biais d'entraînement) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:c1195a9b04cf8bcb
