@@ -396,3 +396,5 @@
 - 2026-12-01T20:10:41-05:00 · paroles de Fabien, 1er décembre 20:10 (le marteau et l'imprimerie, travail collectif condensé) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:86d92d0c9f8ef4e3
 - 2026-12-01T20:13:41-05:00 · paroles de Fabien, 1er décembre 20:13 (partager l'échange au conseil ; accord sur la forme de la séance 15) versées dans fil/paroles-de-fabien/2026-12-01.md · sha256:593048690f162a5b
 - 2026-12-01T20:15:07-05:00 · séance 2026-12-01-echange-du-1er-decembre ouverte · vérificateur gpt
+- 2026-12-01T20:26:13-05:00 · séance 16, tour 1 : consignes relayées à GPT (discussion 6af14c47…), Gemini (même discussion, avec le texte central intégral) et Fable (discussion neuve 85c3f1d6-4bf7-4766-a727-d5acf3a32b4b, avec son dossier)
+- 2026-12-01T20:26:46-05:00 · séance 2026-12-01-echange-du-1er-decembre · tour 1 · claude (B) · relais · tour-1/claude.md · sha256:e8493f32b3ac04b4
