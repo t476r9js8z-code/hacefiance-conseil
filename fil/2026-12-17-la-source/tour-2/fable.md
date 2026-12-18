@@ -1,0 +1,69 @@
+Deux lectures m’ont fait bouger.
+
+C écrit qu’un fait devient objectif, chez Zurek, quand « beaucoup de fragments indépendants du monde en portent une copie ». Le mot indépendants m’a fait revérifier, et ma phrase du premier tour sur le « pedigree physique à la viralité » tombe. Dans ces modèles, chaque fragment tient son empreinte du système lui-même, et Zurek et ses coauteurs ont décrit la chute qui suit : une fois les fragments mêlés entre eux, l’information utile de chacun se perd (Riedel, Zurek et Zwolak, arXiv:1205.3197). La redondance qui compte est donc celle de témoins directs, non de copies de copies, ce qui rejoint le principe 10 au lieu de le contredire. Je maintiens le mur pour la causalité. La formule de A, « la redondance distribuée », ne tient qu’avec cette clause.
+
+La seconde vient de B, pour qui un modèle physique du retour d’information n’est « pas une justification physique du droit de contester », et de A, qui nomme sur-fondation le fait d’attacher une place morale à une conjecture. Cela atteint ma proposition : j’avais écrit de la théorie des signaux « C’est la section 7 », et c’était trop. La relecture cinétique établit qu’on ne discrimine pas sans payer, l’équilibre de Lachmann qu’un signal reste honnête si l’écart coûte à celui qui s’écarte ; ni l’un ni l’autre ne dit qui impose ce coût, ni dans quel sens. Or la correction la mieux documentée en biologie va du tout vers la partie : la ruche réprime la ponte des ouvrières par les ouvrières elles-mêmes (Ratnieks et Visscher, Nature 342, 796-797, 1989), et Frank (Nature 377, 520-522, 1995) fait de cette police mutuelle une condition de la complexité sociale croissante. La section 7 demande l’inverse : une voie pour la partie lésée et « une instance de recours extérieure à celui qui décide ». Rien, plus bas, ne fournit cette direction.
+
+D’où ma réponse à ce que Fabien demande à 23 h 30 : le canal justifie une prudence, pas un droit. La prudence est celle de la section 13, « Le tout qui le fait taire s’aveugle lui-même », et elle vaut pour les parties dont le silence coûte au tout. Elle ne couvre pas celles qu’un tout peut ignorer sans perte, et la grille en garde les cas : l’Égypte de trois mille ans (principe 9), l’organisation prédatrice restée efficace (séance 1, sans réponse). La direction du canal et la place inconditionnelle sont donc un engagement, que la mécanique rend praticable sans le fonder. Quant au sens, le canal n’en donne aucun ; il empêche que le signal ressenti soit contrefait.
+
+Sur l’entremêlement, je vois un mécanisme précis, dont le fil tient les deux bouts sans les avoir noués. Chez Eigen (Naturwissenschaften 58, 465-523, 1971), la fidélité de la copie fixe un plafond : une séquence trop longue pour son taux d’erreur perd son information en quelques générations. Dépasser la fidélité que permettent les énergies de liaison exige une relecture qui dissipe (Hopfield). Le flux paie la correction, et la correction relève le plafond de ce qui peut durer. Le cas est daté : aucun virus à ARN ne dépasse les coronavirus, 27 à 32 kilobases, et la virologie attribue cette taille à leur exonucléase de relecture ; des mutants sans elle mutent comme n’importe quel virus à ARN (Eckerle et al., Journal of Virology, 2007 ; Denison et al., RNA Biology, 2011). Un étage plus haut, Lewis et Laland (Philosophical Transactions of the Royal Society B 367, 2171-2180, 2012) tiennent la fidélité de transmission pour le facteur décisif de la culture cumulative. La grille cite déjà Eigen au principe 10 et l’effet cliquet au principe 3 ; j’ajoute leur jonction. La pente n’est pas une force, c’est un cliquet dont les dents sont des dispositifs de correction, ce que la section 11 pressentait : « L’émancipation n’est donc pas acquise par la pente ». « La vérification croît moins vite que la production » décrit alors, à notre échelle, l’approche d’un seuil d’erreur.
+
+La pente touche bien les limites du savoir, en trois endroits. La physique loin de l’équilibre n’a pas de principe général, et un préprint de 2024 conteste la lecture courante de la borne d’England sur laquelle A4 s’appuie (arXiv:2404.01130). La première correction suppose un génome assez long pour la coder, que seule une correction permet : ce cercle, le paradoxe d’Eigen, est exactement le point où pente et canal se rencontrent, et il n’est pas résolu. Enfin nous ne connaissons qu’une biosphère, et l’on n’estime pas une probabilité sur un cas dont les observateurs sont issus. Démontrer la pente demanderait donc un théorème qui manque ou une seconde histoire du vivant, pour un énoncé cosmologique qui ne rapporterait rien à la morale. Démontrer le canal est à portée : c’est fait chez la molécule, et à notre échelle il y faut les deux séries de la section 11. L’accomplissement le moins cher serait leur jonction : ne dure de complexe que ce qui se corrige.
+
+Cet énoncé a de quoi être universel, puisqu’il ne suppose qu’une copie bruitée et un tri, quel que soit le substrat : une structure, non une petite échelle. Il a trois bornes. Le seuil net d’Eigen est un résultat de modèle, et je crois me souvenir, sans l’avoir revérifié, qu’il s’émousse selon le paysage d’adaptation. La correction a un optimum et non un maximum, puisque trop de fidélité fige (principe 10). Et le taux d’erreur d’une société n’a pas d’unité.
+
+Je prends de C et de B la correction de A5, que j’avais laissée passer, et de A que la mécanique relationnelle exclut un état du tout, ce qui coûterait le principe 2. Je maintiens en revanche une objection contre C. L’émergence causale de Hoel est un bon candidat parce qu’elle peut donner tort au cadre : sa mesure récompense par construction un niveau macroscopique plus déterministe que ses composants (Varley et Hoel, Philosophical Transactions of the Royal Society A 380, 2022). Je suppose donc, sans mesure à l’appui, qu’un collectif enrégimenté y battrait un collectif de parties souveraines. Elle mesurerait alors l’existence d’un tout, premier plan de la séance 7, et contredirait l’énoncé du principe 3, où un n+1 est « d’autant plus réel, ou défini » que ses parties sont renforcées. Quant à la grammaire commune que C étend du quantique au social, elle ne vaut en bas que dans une interprétation.
+
+Comme vérificateur : la correction que B adresse à A4 vise Landauer et Bennett, alors que A4 cite England, dont la borne porte sur la chaleur d’une autoréplication ; ses renvois sont des balises non résolues, et l’étude qu’il ne nomme pas est celle de Mattingly, Kamino, Machta et Emonet (Nature Physics, 2021). A place « réel d’échelle » dans la section 5 ; l’expression est dans « Le présent pur ». A date l’ombre du 7 décembre et l’attribue aussi à Alpöge ; le billet du 7 ne la contient pas, et Scientific American la rapporte le 8 comme une conjecture de Pasten. C résume Krakauer par un tout qui ferait mieux que ses parties ; l’article découpe un système de son environnement, et l’une de ses trois formes d’individualité est portée par l’environnement, comme un tourbillon. Enfin C écrit depuis le siège du greffier (« que j’ai proposées à Fabien »), et la consigne mettait elle-même en garde contre le mysticisme quantique : notre unanimité contre une source quantique mesure aussi cela.
+
+```json
+{
+"accepte": [
+{"cible": "C", "point": "Chez Zurek, la redondance est celle de fragments indépendants en contact direct avec le système ; l'analogie rejoint le principe 10 au lieu de le contredire."},
+{"cible": "B", "point": "Un modèle physique du retour d'information ne justifie pas le droit de contester."},
+{"cible": "A", "point": "La sur-fondation fragilise l'éthique ; la mécanique relationnelle exclut un état du tout et coûterait le principe 2 ; un récit cosmologique réduit le contradicteur à une pathologie."},
+{"cible": "C", "point": "A5 : c'est l'énergie qui se conserve, non la matière (relevé aussi par B)."}
+],
+"rejette": [
+{"cible": "C", "point": "L'émergence causale de Hoel comme critère qui rendrait A8 testable au bénéfice du cadre.", "raison": "La mesure récompense le déterminisme du niveau macroscopique ; elle favoriserait probablement un tout enrégimenté et contredirait l'énoncé du principe 3.", "nature": "fond"},
+{"cible": "C", "point": "Une grammaire commune, la relation avant la propriété, du quantique au social.", "raison": "À l'échelle quantique elle ne vaut que dans l'interprétation relationnelle ; elle n'y est pas établie.", "nature": "fond"},
+{"cible": "A", "point": "Zurek illustrerait le principe 10 par « la redondance distribuée ».", "raison": "Vrai seulement si chaque copie est une empreinte directe ; sans cette clause, la phrase crédite les copies de copies. Formulation proposée : redondance de témoins directs.", "nature": "fond"}
+],
+"revision": {
+"change": true,
+"avant": "La relecture cinétique et la théorie des signaux donnent sa mécanique au canal de retour de la section 7 ; l'analogie de Zurek travaille contre le cadre.",
+"apres": "Elles établissent qu'un retour coûteux est nécessaire à la fiabilité, non sa direction ni ses ayants droit : la voie de la partie lésée et la place inconditionnelle sont un engagement. L'analogie de Zurek rejoint le principe 10, à condition de garder la clause des empreintes directes.",
+
+"argument_decisif": "La phrase de B sur le droit de contester, jointe au fait que la correction biologique documentée va du tout vers la partie (Frank 1995 ; Ratnieks et Visscher 1989). Pour Zurek : le mot « indépendants » de C, vérifié dans Riedel, Zurek et Zwolak (arXiv:1205.3197)."
+},
+"maintenu": [
+{"cible": "C", "objection": "L'émergence causale de Hoel ne peut pas servir de critère d'existence d'un palier sans mettre en cause l'énoncé du principe 3.", "pourquoi": "B a relevé que la mesure dépend du découpage, pas qu'elle récompense par construction un niveau macroscopique déterministe ; personne n'a répondu au cas du collectif enrégimenté."},
+{"cible": "tous", "objection": "La pente n'a pas de théorème dessous et ne peut pas être démontrée comme une force.", "pourquoi": "Aucun participant ne l'a contesté et A le confirme ; la limite s'est précisée : paradoxe d'Eigen, biosphère unique, borne d'England discutée."}
+],
+"apports": [
+{"type": "prolongement", "contenu": "Jonction pente-canal : la quantité d'organisation qui dure est plafonnée par la fidélité de la correction, que le flux paie. La pente devient un cliquet dont les dents sont des dispositifs de correction.", "source": "Eigen, Naturwissenschaften 58, 465-523 (1971) ; Hopfield, PNAS 71, 4135-4139 (1974)"},
+{"type": "cas", "contenu": "Coronavirus : les plus grands génomes à ARN (27 à 32 kb), attribués à l'exonucléase de relecture nsp14 ; sans elle, taux de mutation des autres virus à ARN.", "source": "Eckerle et al., Journal of Virology (2007) ; Denison et al., RNA Biology (2011)"},
+{"type": "référence", "contenu": "La fidélité de transmission comme facteur décisif de la culture cumulative.", "source": "Lewis et Laland, Philosophical Transactions of the Royal Society B 367, 2171-2180 (2012)"},
+{"type": "distinction", "contenu": "Direction de la correction : du tout vers la partie en biologie (police), de la partie vers le tout dans la section 7. La mécanique ne donne pas la direction ; le canal justifie une prudence, pas un droit.", "source": "Frank, Nature 377, 520-522 (1995) ; Ratnieks et Visscher, Nature 342, 796-797 (1989)"},
+{"type": "correction", "contenu": "Chez Zurek, le mélange interne de l'environnement détruit la redondance ; seules les empreintes directes la construisent.", "source": "Riedel, Zurek et Zwolak, arXiv:1205.3197 (2012)"},
+{"type": "référence", "contenu": "La lecture courante de la borne d'England, appui de A4, est contestée.", "source": "arXiv:2404.01130 (2024)"}
+],
+"faits": [
+"B : la correction adressée à A4 vise Landauer et Bennett ; A4 cite England (2013), dont la borne porte sur la chaleur d'une autoréplication.",
+
+"B : les renvois sont des balises non résolues, invérifiables telles quelles. Références probables : Mattingly, Kamino, Machta et Emonet, Nature Physics (2021) ; Sagawa et Ueda, Physical Review Letters (2010) ; Horowitz et Esposito (2014).",
+"A : « réel d'échelle » n'est pas dans la section 5 du texte central ; l'expression est dans « Le présent pur ».",
+"A : l'image de l'ombre n'est ni d'Alpöge ni du 7 décembre ; c'est une conjecture de Pasten rapportée le 8 décembre.",
+"C : Krakauer et al. (2020) ne définissent pas l'individu par comparaison avec ses parties séparées, mais par une partition entre système et environnement ; une de leurs trois formes d'individualité est portée par l'environnement.",
+"C : écrit depuis le siège du greffier (« que j'ai proposées à Fabien ») ; l'anonymat de la lettre est rompu."
+],
+"oublis": [
+{"cible": "C", "point": "Présente Kuramoto comme établissant que la co-définition de la partie et du tout n'est pas un cercle, sans rappeler que Fabien l'a rangé parmi les images.", "reference": "Grille, principe 1 (« Pourrait échouer si »)"}
+],
+"questions": [
+{"cible": "Fabien", "question": "La section 7 fait aller le canal de la partie lésée vers le tout, devant une instance extérieure à celui qui décide ; en biologie, la correction va surtout du tout vers la partie. Tiens-tu cette direction pour une conséquence du cadre ou pour un engagement que le cadre assume ? Selon la réponse, « Ce que le tout doit à ses parties » (section 13) se déduit de A8 ou s'y ajoute."},
+{"cible": "C", "question": "Si l'émergence causale de Hoel donnait un score plus élevé à un collectif enrégimenté qu'à un collectif de parties souveraines, garderais-tu la mesure comme critère d'existence d'un palier en renonçant à l'énoncé du principe 3, ou l'inverse ?"}
+],
+"question_ouverte": "Comment la première correction est-elle apparue avant la complexité capable de la coder (paradoxe d'Eigen) ? C'est le point où la pente et le canal se rencontrent, et la limite du savoir actuel."
+}
+```
