@@ -448,3 +448,4 @@
 - 2026-12-02T19:34:31-05:00 · paroles de Fabien, 2 décembre 19:34 (correction de 19:33 : « concerté », non « concentré ») versées dans fil/paroles-de-fabien/2026-12-02.md · sha256:0c14a3f7eca0301b
 - 2026-12-14T22:17:18-05:00 · paroles de Fabien, 14 décembre 22:16 (la « neuralese » pourrait-elle être utilisée ?) versées dans fil/paroles-de-fabien/2026-12-14.md · sha256:e3619a88ad325f33
 - 2026-12-17T21:48:20-05:00 · paroles de Fabien, 17 décembre 21:48 (recherche « absolute shutpka ») versées dans fil/paroles-de-fabien/2026-12-17.md · sha256:01a3571fd6df2a46
+- 2026-12-17T21:51:36-05:00 · paroles de Fabien, 17 décembre 21:51 (précision : l'ingénieur de l'hypothèse de Riemann) versées dans fil/paroles-de-fabien/2026-12-17.md · sha256:9262092033c6a15f
