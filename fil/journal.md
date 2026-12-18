@@ -470,3 +470,5 @@
 - 2026-12-17T23:14:18-05:00 · séance 2026-12-17-la-source · tour 1 · gemini (A) · relais · tour-1/gemini.md · sha256:049886d8b40b36d2
 - 2026-12-17T23:14:18-05:00 · séance 2026-12-17-la-source · tour 1 · fable (D) · relais · tour-1/fable.md · sha256:bd820e57960def81
 - 2026-12-17T23:22:37-05:00 · paroles de Fabien, 17 décembre 23:22 (contexte de la question de Fable) versées dans fil/paroles-de-fabien/2026-12-17.md · sha256:0370a5efc4ee2296
+- 2026-12-17T23:30:59-05:00 · paroles de Fabien, 17 décembre 23:30 (réponse à la question de Fable : démontrer les deux, la pente aux limites du savoir, le canal et la morale, voir comment les deux s'entremêlent) versées dans fil/paroles-de-fabien/2026-12-17.md · sha256:1ba773a2e9bec36f
+- 2026-12-17T23:31:15-05:00 · séance 18, tour 2 : le greffier ajoute aux quatre consignes du tour 2 une section « Fabien répond à la question de D », avec ses mots de 23:30 tels quels et la demande d'examiner comment pente et canal s'entremêlent
