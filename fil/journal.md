@@ -450,3 +450,4 @@
 - 2026-12-17T21:48:20-05:00 · paroles de Fabien, 17 décembre 21:48 (recherche « absolute shutpka ») versées dans fil/paroles-de-fabien/2026-12-17.md · sha256:01a3571fd6df2a46
 - 2026-12-17T21:51:36-05:00 · paroles de Fabien, 17 décembre 21:51 (précision : l'ingénieur de l'hypothèse de Riemann) versées dans fil/paroles-de-fabien/2026-12-17.md · sha256:9262092033c6a15f
 - 2026-12-17T21:58:31-05:00 · paroles de Fabien, 17 décembre 21:58 (quel modèle, quel coût en jetons) versées dans fil/paroles-de-fabien/2026-12-17.md · sha256:19d688fd7a00dcca
+- 2026-12-17T22:03:54-05:00 · paroles de Fabien, 17 décembre 22:03 (un langage machine serait-il incompatible ?) versées dans fil/paroles-de-fabien/2026-12-17.md · sha256:180e83e7e109e3d1
