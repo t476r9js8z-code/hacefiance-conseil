@@ -19,9 +19,48 @@
     "1/claude",
     "1/gpt",
     "1/gemini",
-    "1/fable"
+    "1/fable",
+    "2/claude",
+    "2/gpt",
+    "2/gemini",
+    "2/fable",
+    "3/claude"
   ],
   "dossier_envoye": {
     "1/gemini": "3f34e07722746c2d"
-  }
+  },
+  "cartes": {
+    "carte.md": {
+      "cartographe": "",
+      "date": "2026-12-18T04:09:24-05:00",
+      "resume": {
+        "rejets": 9,
+        "changements": 4,
+        "apports": 18,
+        "desaccords_de_mots": 0,
+        "oublis": 2,
+        "lues": 4,
+        "membres": 4,
+        "signaux": [
+          "**Convergence suspecte** : tous les participants déclarent avoir changé de position.",
+          "**Tournant possible** : 4 changement(s) de position déclaré(s).",
+          "**Mémoire à rafraîchir** : 2 oublis relevés chez C ; lui renvoyer le corpus et la grille (`rafraichir`).",
+          "**Citations à vérifier** : 6 passage(s) entre guillemets introuvable(s) (voir Contrôles mécaniques)."
+        ],
+        "questions": 5,
+        "questions_fabien": [
+          "Acceptes-tu que la pente soit écrite comme une condition (rien ne monte plus haut que sa capacité à se corriger) plutôt que comme une direction (la complexité tend à croître) ? Le statut de la pente dans le corps en dépend (sections 2 et 4).",
+          "Accepterais-tu de reformuler la « pente » des sections 2 et 4 comme un cliquet conditionné par la qualité des canaux de correction, en assumant que la direction du canal vers la partie lésée (section 7) relève d'un choix de souveraineté plutôt que de la physique — ce qui permettrait d'amender les formulations trop fortes des sections 2 et 4 et du glossaire sans toucher à la section 13 ?",
+          "La section 7 fait aller le canal de la partie lésée vers le tout, devant une instance extérieure à celui qui décide ; en biologie, la correction va surtout du tout vers la partie. Tiens-tu cette direction pour une conséquence du cadre ou pour un engagement que le cadre assume ? Selon la réponse, « Ce que le tout doit à ses parties » (section 13) se déduit de A8 ou s'y ajoute."
+        ],
+        "lettres": {
+          "A": "gemini",
+          "B": "gpt",
+          "C": "claude",
+          "D": "fable"
+        }
+      }
+    }
+  },
+  "etat_fait": true
 }

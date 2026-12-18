@@ -487,3 +487,14 @@
 - 2026-12-18T00:28:15-05:00 · paroles de Fabien, 18 décembre 00:28 (démarches pour les clés d'API) versées dans fil/paroles-de-fabien/2026-12-18.md · sha256:9ef770876f46db7b
 - 2026-12-18T03:17:01-05:00 · séance 18, tour 2 : relance programmée — Gemini repassé sur « Analyse plus approfondie » (4 Neon), réflexion « Élevé » ; consigne (avec la réponse de Fabien de 00:11) et dossier rejoints, tour 2 renvoyé. La réponse lancée la veille en mode « Auto », que le greffier croyait arrêtée, apparaît complète dans le fil ; elle n'est pas versée
 - 2026-12-18T03:46:23-05:00 · séance 18, tour 2 : la réponse de Gemini (Neon, réflexion élevée) s'est terminée sur un message d'erreur générique (« Je ne peux pas vous aider à ce sujet… ») après une longue recherche ; une seule relance faite, avec la consigne seule rejointe et le dossier laissé plus haut
+- 2026-12-18T04:09:00-05:00 · séance 18, tour 2 : réponse de Gemini (Neon, réflexion élevée) récoltée après la relance ; nettoyage habituel (nom de pièce jointe, ponctuations et lignes coupées recollées), bloc JSON repris du code de la page ; texte affiché sha256:afa9081a49c72c77, déposé sha256:172b8d2e780c62d0
+- 2026-12-18T04:09:00-05:00 · séance 2026-12-17-la-source · tour 2 · claude (C) · relais · tour-2/claude.md · sha256:77c373250b613137
+- 2026-12-18T04:09:00-05:00 · séance 2026-12-17-la-source · tour 2 · gpt (B) · relais · tour-2/gpt.md · sha256:711bfdd6299c2e30
+- 2026-12-18T04:09:00-05:00 · séance 2026-12-17-la-source · tour 2 · gemini (A) · relais · tour-2/gemini.md · sha256:172b8d2e780c62d0
+- 2026-12-18T04:09:00-05:00 · séance 2026-12-17-la-source · tour 2 · fable (D) · relais · tour-2/fable.md · sha256:fb4e0dc15df9d870
+- 2026-12-18T04:09:23-05:00 · séance 2026-12-17-la-source · tour 3 · claude (C) · relais · tour-3/claude.md · sha256:5b82ca138937182c
+- 2026-12-18T04:09:23-05:00 · séance 2026-12-17-la-source · 3 question(s) pour Fabien
+- 2026-12-18T04:09:24-05:00 · séance 2026-12-17-la-source · carte.md · cartographe mécanique · sha256:4dded223386cab45
+- 2026-12-18T04:09:24-05:00 · séance 2026-12-17-la-source · état du fil mis à jour · sha256:7223c69ff1c449fd
+- 2026-12-18T04:09:44-05:00 · séance 18, tour 3 : réponse du greffier aux questions de A et D (émergence causale de Hoel et collectif enrégimenté) ; carte écrite par l'outil
+- 2026-12-18T04:09:44-05:00 · séance 18 : note du greffier sur les contrôles de la carte — les deux citations de D jugées introuvables (« Beaucoup de voix ne font pas beaucoup de sources », « La vérification croît moins vite que la production ») sont dans la grille, principe 10, que l'outil ne fouille pas ; trois autres sont des titres d'articles extérieurs ; la dernière (« rien ne monte plus haut que sa capacité à se corriger ») est une formulation du greffier, proposée comme telle, et non une citation
