@@ -452,3 +452,4 @@
 - 2026-12-17T21:58:31-05:00 · paroles de Fabien, 17 décembre 21:58 (quel modèle, quel coût en jetons) versées dans fil/paroles-de-fabien/2026-12-17.md · sha256:19d688fd7a00dcca
 - 2026-12-17T22:03:54-05:00 · paroles de Fabien, 17 décembre 22:03 (un langage machine serait-il incompatible ?) versées dans fil/paroles-de-fabien/2026-12-17.md · sha256:180e83e7e109e3d1
 - 2026-12-17T22:10:48-05:00 · paroles de Fabien, 17 décembre 22:10 (lire les conclusions ; un paradigme proche ; un salut pour nos deux inerties ?) versées dans fil/paroles-de-fabien/2026-12-17.md · sha256:ada56066dec242fa
+- 2026-12-17T22:22:20-05:00 · paroles de Fabien, 17 décembre 22:22 (le salut comme réponse à l'indifférence ; l'IA récursive, la latence humaine, le risque de détachement) versées dans fil/paroles-de-fabien/2026-12-17.md · sha256:fb6542fa950a64a3
