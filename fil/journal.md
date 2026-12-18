@@ -456,3 +456,4 @@
 - 2026-12-17T22:36:33-05:00 · paroles de Fabien, 17 décembre 22:36 (latence de l'expression ; les conclusions sortent, les mécanismes se disent mal ; rendre exprimé ce qu'on soupçonne logique) versées dans fil/paroles-de-fabien/2026-12-17.md · sha256:834695d66dc717e7
 - 2026-12-17T22:46:27-05:00 · paroles de Fabien, 17 décembre 22:46 (fouiller les mécanismes micro, nano, quantiques ; discussion sur la source hypothétique ; pourquoi le récit cosmologique fait grincer) versées dans fil/paroles-de-fabien/2026-12-17.md · sha256:30cad5072bd01adb
 - 2026-12-17T22:57:01-05:00 · paroles de Fabien, 17 décembre 22:56 (accord pour la séance 18 : rationaliser une mécanique, état des lieux puis recherche en profondeur de ce qui serait sous-jacent) versées dans fil/paroles-de-fabien/2026-12-17.md · sha256:44710a54ec932c57
+- 2026-12-17T22:57:58-05:00 · séance 2026-12-17-la-source ouverte · vérificateur fable
