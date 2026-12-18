@@ -483,3 +483,4 @@
 - 2026-12-18T00:14:40-05:00 · paroles de Fabien, 18 décembre 00:14 (jusqu'à quand Gemini est bloqué) versées dans fil/paroles-de-fabien/2026-12-18.md · sha256:9f1b282bc448112f
 - 2026-12-18T00:15:15-05:00 · séance 18, tour 2 : la consigne de Gemini, encore à relayer, reçoit en plus la réponse de Fabien de 00:11 à la question de D ; le modèle approfondi de Gemini revient le 18 décembre à 03:08, et un rappel est programmé pour 03:15
 - 2026-12-18T00:15:22-05:00 · paroles de Fabien, 18 décembre 00:15 (GPT fait-il encore partie du débat ?) versées dans fil/paroles-de-fabien/2026-12-18.md · sha256:5b3093f8d3f7ba84
+- 2026-12-18T00:25:02-05:00 · paroles de Fabien, 18 décembre 00:24 (exploiter les temps morts des forfaits pour entretenir le projet, sa recherche et sa finalité) versées dans fil/paroles-de-fabien/2026-12-18.md · sha256:9fef34b2821e28e1
