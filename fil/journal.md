@@ -482,3 +482,4 @@
 - 2026-12-18T00:11:59-05:00 · paroles de Fabien, 18 décembre 00:11 (réponse à la question de Fable : rapport de force ; les abeilles ne montrent pas une suppression de souveraineté ; toute frustration n'engendre pas une indignation motrice) versées dans fil/paroles-de-fabien/2026-12-18.md · sha256:d225716f3b0c6303
 - 2026-12-18T00:14:40-05:00 · paroles de Fabien, 18 décembre 00:14 (jusqu'à quand Gemini est bloqué) versées dans fil/paroles-de-fabien/2026-12-18.md · sha256:9f1b282bc448112f
 - 2026-12-18T00:15:15-05:00 · séance 18, tour 2 : la consigne de Gemini, encore à relayer, reçoit en plus la réponse de Fabien de 00:11 à la question de D ; le modèle approfondi de Gemini revient le 18 décembre à 03:08, et un rappel est programmé pour 03:15
+- 2026-12-18T00:15:22-05:00 · paroles de Fabien, 18 décembre 00:15 (GPT fait-il encore partie du débat ?) versées dans fil/paroles-de-fabien/2026-12-18.md · sha256:5b3093f8d3f7ba84
