@@ -469,3 +469,4 @@
 - 2026-12-17T23:14:18-05:00 · séance 2026-12-17-la-source · tour 1 · gpt (B) · relais · tour-1/gpt.md · sha256:502808cfc2a71c77
 - 2026-12-17T23:14:18-05:00 · séance 2026-12-17-la-source · tour 1 · gemini (A) · relais · tour-1/gemini.md · sha256:049886d8b40b36d2
 - 2026-12-17T23:14:18-05:00 · séance 2026-12-17-la-source · tour 1 · fable (D) · relais · tour-1/fable.md · sha256:bd820e57960def81
+- 2026-12-17T23:22:37-05:00 · paroles de Fabien, 17 décembre 23:22 (contexte de la question de Fable) versées dans fil/paroles-de-fabien/2026-12-17.md · sha256:0370a5efc4ee2296
