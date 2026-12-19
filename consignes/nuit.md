@@ -4,9 +4,9 @@
 
 ## Ce qu'une nuit peut faire
 
-- Lire `fil/etat.md`, `fil/ordre-du-jour.md` et la fin de `fil/journal.md`.
+- Lire `fil/etat-du-fil.md`, `fil/ordre-du-jour.md` et la fin de `fil/journal.md`.
 - Prendre le premier point ouvert de l'ordre du jour qui ne dit pas « ne se traite pas la nuit ».
-- Ouvrir ou avancer une séance avec `conseil.py`, relayer à GPT, Gemini et Fable par Claude in Chrome (méthode : `relais-gpt-gemini.md` si présent, sinon la pratique du journal), déposer les réponses, dresser la carte.
+- Ouvrir ou avancer une séance avec `conseil.py`, relayer à GPT, Gemini et Fable par Claude in Chrome (méthode : `consignes/relais.md`), déposer les réponses, dresser la carte.
 - Journaliser chaque relais, chaque retouche et chaque incident, pousser après chaque étape.
 - Laisser à Fabien, en fin de nuit, un résumé court : ce qui a été fait, ce qui bloque, les questions qui lui reviennent.
 
